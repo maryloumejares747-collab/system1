@@ -8,13 +8,19 @@ Each team member will have specific responsibilities to ensure that all parts of
 
 
 Role	Responsibilities
-Project Leader	Oversees project development, assigns tasks, and monitors progress.
-Frontend Developer	Develops the user interface, dashboards, and interactive components.
-Backend Developer	Develops server-side functionality, APIs, and system logic.
-Database Developer	Designs and manages the database and relationships.
-Tester / QA	Tests system functionality, identifies bugs, and verifies fixes.
-Documentation Lead	Prepares project documentation and user guides.
-Team members may have multiple responsibilities depending on the size of the development team.
+Project Leader (Derlie Ann Ongco)
+Oversees project development, assigns tasks, and monitors progress.
+Frontend Developer (Carl Jason Cosep)
+Develops the user interface, dashboards, and interactive components.
+Backend Developer (Juliana Francesca Valiente)
+Develops server-side functionality, APIs, and system logic.
+Database Developer (Juliana Francesca Valiente)
+Designs and manages the database and relationships.
+Tester / QA	(Samantha Sagca-an) Tests system functionality, identifies bugs, and verifies fixes.
+Documentation Lead (Mary Lou Mejares) 
+Prepares project documentation and user guides.
+Team members (Angel Pulao, Kieth Vivas)
+may have multiple responsibilities depending on the size of the development team.
 
 2. Branch Naming Conventions
 To keep the Git repository organized, all team members must follow a consistent branch naming convention.
